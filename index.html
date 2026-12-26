@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7ef">
+  <meta name="description" content="Three ways into Amelia McGovern’s industrial design portfolio. A collection link and framing study by TJ McGovern.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Amelia McGovern · A portfolio study by TJ McGovern</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="./assets/runner.svg">
+  <script type="module" src="./studio.mjs"></script>
+</head>
+<body>
+  <header>
+    <h1>Amelia McGovern</h1>
+    <a class="site" href="https://ameliamcgoverndesign.com/">Visit Amelia’s portfolio</a>
+  </header>
+  <main>
+    <div class="bar">
+      <h2>Who’s reviewing her portfolio?</h2>
+      <nav aria-label="Choose a design audience">
+        <a href="#footwear" aria-current="true">Footwear</a>
+        <a href="#textiles">Textiles</a>
+        <a href="#product">Product design</a>
+      </nav>
+    </div>
+    <figure>
+      <div class="pair" data-collection="footwear" aria-hidden="true">
+        <div class="frame landscape"></div>
+        <div class="frame portrait"></div>
+      </div>
+      <figcaption>
+        <span id="note">Demo artwork · Desktop and mobile</span>
+        <button id="motion" type="button" hidden>Pause motion</button>
+      </figcaption>
+    </figure>
+    <section aria-labelledby="name">
+      <div aria-live="polite" aria-atomic="true">
+        <h2 id="name">Footwear &amp; CMF</h2>
+        <p id="story">Send a footwear studio straight to Amelia’s gravel shoe, from the first sketches to the 3D-printed prototype.</p>
+      </div>
+      <div class="actions">
+        <a id="open" href="https://ameliamcgoverndesign.com/work/footwear-cmf">Open collection</a>
+        <button type="button" id="copy" hidden>Copy link</button>
+      </div>
+      <p role="status" id="status"></p>
+      <input type="url" id="manual" readonly aria-label="Select and copy this collection URL" hidden>
+    </section>
+    <noscript>Choose another live collection on Amelia’s site for <a href="https://ameliamcgoverndesign.com/work/textiles-surface-design">textiles</a> or <a href="https://ameliamcgoverndesign.com/work/product-industrial-design">product design</a>.</noscript>
+  </main>
+  <footer>
+    <p>Portfolio work by Amelia McGovern and collaborators. Website by TJ McGovern.</p>
+    <a href="https://teejmcgovern.com/work/amelia-mcgovern#collections">Read the case study</a>
+  </footer>
+</body>
+</html>

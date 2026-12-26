@@ -44,7 +44,8 @@ h2 { font-size: clamp(36px, 4vw, 61px); line-height: 1.06; letter-spacing: -.032
   .pair[data-collection="product"] { grid-template-columns: 1fr 1.94fr }
 }
 @media (max-width: 675px) {
-  [data-collection="product"] .work:last-child .art { aspect-ratio: 3 / 4 }
+  /* The still is landscape. Leave room for the portrait film on playback. */
+  [data-collection="product"] .work:last-child .art:has(.show) { aspect-ratio: 3 / 4 }
 }
 .work span { display: block; padding: 16px 4px 4px; line-height: 1.25; font-weight: 500; letter-spacing: -.02em }
 #motion {

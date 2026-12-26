@@ -29,11 +29,17 @@ test('empty, malformed and off-site inputs default to footwear', () => {
   }
 })
 
-test('each collection has a distinct two-line mobile treatment and introduction', () => {
-  for (const c of collections) {
-    assert.equal(c.title.length, 2)
-    assert.ok(c.title.every(line => line.trim().length > 0))
+test('each selection offers two real projects and one opt-in film', () => {
+  const projects = collections.flatMap(c => c.projects)
+  assert.equal(new Set(projects.map(p => p.href)).size, 6)
+  for (const { projects } of collections) {
+    assert.equal(projects.length, 2)
+    assert.equal(projects.filter(p => p.film).length, 1)
+    for (const { href, image, alt, film } of projects) {
+      assert.ok(alt.trim())
+      for (const link of [href, image, film].filter(Boolean)) {
+        assert.equal(new URL(link).origin, 'https://ameliamcgoverndesign.com')
+      }
+    }
   }
-  assert.equal(new Set(collections.map(c => c.story)).size, collections.length)
-  assert.equal(new Set(collections.map(c => c.title.join(''))).size, collections.length)
 })

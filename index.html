@@ -3,55 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f7ef">
+  <meta name="theme-color" content="#17181b">
   <meta name="description" content="Three ways into Amelia McGovern’s industrial design portfolio. A collection link and framing study by TJ McGovern.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https://teejmcgovern.com/studio/media/ https://ameliamcgoverndesign.com/brand/ https://ameliamcgoverndesign.com/work/; media-src https://ameliamcgoverndesign.com/work/ https://ameliamcgoverndesign.com/video/; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="referrer" content="no-referrer">
   <title>Amelia McGovern · A portfolio study by TJ McGovern</title>
+  <link rel="icon" href="./assets/face.webp">
+  <link rel="stylesheet" href="./tj.css">
+  <script type="module" src="./tj.mjs"></script>
   <link rel="stylesheet" href="./style.css">
-  <link rel="icon" href="./assets/runner.svg">
   <script type="module" src="./studio.mjs"></script>
 </head>
 <body>
-  <header>
-    <h1>Amelia McGovern</h1>
-    <a class="site" href="https://ameliamcgoverndesign.com/">Visit Amelia’s portfolio</a>
+  <header class="tj-header">
+    <a class="tj-home" href="https://teejmcgovern.com/" aria-label="TJ McGovern home">
+      <svg viewBox="0 0 100 50" aria-hidden="true">
+        <svg x="29" y="0" width="40" height="21" viewBox="53 85 430 224">
+          <image href="./assets/ink.webp" width="2163" height="727"/>
+        </svg>
+        <svg x="0" y="23" width="100" height="23" viewBox="490 52 1220 278">
+          <image href="./assets/ink.webp" width="2163" height="727"/>
+        </svg>
+      </svg>
+    </a>
+    <nav aria-label="Project links">
+      <a class="tj-work" href="https://teejmcgovern.com/work">Work</a>
+      <a href="https://teejmcgovern.com/work/amelia-mcgovern#collections">Case study</a>
+      <button type="button" class="tj-theme" aria-label="Switch to light mode" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g class="tj-sun"><circle cx="12" cy="12" r="5.5"/>
+            <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2m11.6 11.6L20 20M4 20l2.2-2.2M17.8 6.2 20 4"/>
+          </g>
+          <path class="tj-moon" d="M20.7 14.2A9 9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z"/>
+        </svg>
+      </button>
+      <a class="visit" href="https://ameliamcgoverndesign.com/">Visit portfolio</a>
+    </nav>
   </header>
   <main>
-    <div class="bar">
-      <h2>Who’s reviewing her portfolio?</h2>
-      <nav aria-label="Choose a design audience">
-        <a href="#footwear" aria-current="true">Footwear</a>
-        <a href="#textiles">Textiles</a>
-        <a href="#product">Product design</a>
-      </nav>
-    </div>
-    <figure>
-      <div class="pair" data-collection="footwear" aria-hidden="true">
-        <div class="frame landscape"></div>
-        <div class="frame portrait"></div>
+    <div class="portfolio">
+      <div class="byline">
+        <img src="https://ameliamcgoverndesign.com/brand/monogram-white.png" width="36" height="36" alt="">
+        <h1>Amelia McGovern</h1>
       </div>
-      <figcaption>
-        <span id="note">Demo artwork · Desktop and mobile</span>
-        <button id="motion" type="button" hidden>Pause motion</button>
-      </figcaption>
-    </figure>
-    <section aria-labelledby="name">
-      <div aria-live="polite" aria-atomic="true">
-        <h2 id="name">Footwear &amp; CMF</h2>
-        <p id="story">Send a footwear studio straight to Amelia’s gravel shoe, from the first sketches to the 3D-printed prototype.</p>
-      </div>
-      <div class="actions">
-        <a id="open" href="https://ameliamcgoverndesign.com/work/footwear-cmf">Open collection</a>
-        <button type="button" id="copy" hidden>Copy link</button>
+      <div class="intro">
+        <div aria-live="polite" aria-atomic="true">
+          <h2 id="name">Footwear &amp; CMF</h2>
+          <p id="story">From a trail shoe for NOBULL to the palette behind a new colorway.</p>
+        </div>
+        <div class="actions">
+          <a id="open" href="https://ameliamcgoverndesign.com/work/footwear-cmf">Open collection</a>
+          <button type="button" id="copy" hidden>Copy link</button>
+        </div>
       </div>
       <p role="status" id="status"></p>
       <input type="url" id="manual" readonly aria-label="Select and copy this collection URL" hidden>
-    </section>
-    <noscript>Choose another live collection on Amelia’s site for <a href="https://ameliamcgoverndesign.com/work/textiles-surface-design">textiles</a> or <a href="https://ameliamcgoverndesign.com/work/product-industrial-design">product design</a>.</noscript>
+      <nav aria-label="Choose a collection" class="collections">
+        <a href="#footwear" aria-current="true">Footwear<span> &amp; CMF</span></a>
+        <a href="#textiles">Textiles<span> &amp; Surface Design</span></a>
+        <a href="#product">Product<span> &amp; Industrial Design</span></a>
+      </nav>
+      <div class="pair" data-collection="footwear"></div>
+      <noscript>Explore <a href="https://ameliamcgoverndesign.com/work/textiles-surface-design">textiles</a> or <a href="https://ameliamcgoverndesign.com/work/product-industrial-design">product design</a>.</noscript>
+    </div>
+    <details id="layouts">
+      <summary>Compare desktop and mobile</summary>
+      <p>I gave each collection its own link so Amelia could choose what a studio sees first. These earlier captures show a collection on desktop and a project on mobile.</p>
+      <div class="screens"></div>
+    </details>
   </main>
-  <footer>
-    <p>Portfolio work by Amelia McGovern and collaborators. Website by TJ McGovern.</p>
-    <a href="https://teejmcgovern.com/work/amelia-mcgovern#collections">Read the case study</a>
+  <footer class="tj-footer">
+    <p>Design work by Amelia McGovern and collaborators. Website by TJ McGovern.</p>
+    <a href="https://github.com/ThomasJMcGovern/amelia-portfolio">View on GitHub</a>
   </footer>
 </body>
 </html>
